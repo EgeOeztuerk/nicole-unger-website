@@ -12,6 +12,7 @@ logline: >-
   SEX AND THE CITY trifft auf deutsche Lebenswirklichkeit – mit der Intimität einer
 
   Kammersitcom und dem Tempo einer Vertical-Serie.
+image: /src/assets/uploads/nie_zu_spaet_plakat_1.png
 linkLabel: "EILIN: Der Creator Pitch von NIE ZU SPÄT"
 linkUrl: https://app.eilin.de/pitch-detail/nie-zu-spat
 order: 4

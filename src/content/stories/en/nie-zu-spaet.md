@@ -13,7 +13,7 @@ logline: >-
   *Sex and the City* meets the reality of life in Germany — with the intimacy of a
 
   chamber sitcom and the fast pace of a vertical-format series.
-image: null
+image: /src/assets/uploads/nie_zu_spaet_plakat_1.png
 linkLabel: EILIN Creator Pitch
 linkUrl: https://app.eilin.de/pitch-detail/nie-zu-spat
 order: 4
