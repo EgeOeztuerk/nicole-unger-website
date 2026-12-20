@@ -6,6 +6,6 @@ status: En développement
 logline: Vertical drama – une série courte au format vertical pour plateformes mobiles.
 image: null
 linkLabel: EILIN
-linkUrl: https://eilin.de/
+linkUrl: https://app.eilin.de/pitch-detail/nie-zu-spat
 order: 4
 ---

@@ -14,7 +14,7 @@ logline: >-
 
   chamber sitcom and the fast pace of a vertical-format series.
 image: null
-linkLabel: EILIN
-linkUrl: https://eilin.de/
+linkLabel: EILIN Creator Pitch
+linkUrl: https://app.eilin.de/pitch-detail/nie-zu-spat
 order: 4
 ---
